@@ -1,0 +1,17 @@
+<!-- ======================================================================= -->
+<!-- ============ Snippet: Open External Links in a New Tab =============== -->
+<!-- ======================================================================= -->
+<script>
+document.addEventListener('DOMContentLoaded', (event) => {
+    const links = document.querySelectorAll('a');
+    const myHost = window.location.hostname;
+
+    links.forEach(link => {
+        // Checks if the link leads to an external page
+        if (link.hostname && link.hostname !== myHost) {
+            link.setAttribute('target', '_blank');
+            link.setAttribute('rel', 'noopener noreferrer'); // Important for security
+        }
+    });
+});
+</script>

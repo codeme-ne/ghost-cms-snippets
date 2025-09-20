@@ -1,0 +1,13 @@
+<!-- ======================================================================= -->
+<!-- ========== Snippet: Automatic Lazy Loading for Images =========== -->
+<!-- ======================================================================= -->
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+  // Selects all images on the page
+  const images = document.querySelectorAll('img');
+  // Adds the 'loading="lazy"' attribute to each image
+  images.forEach(img => {
+    img.setAttribute('loading', 'lazy');
+  });
+});
+</script>
